@@ -1,0 +1,8 @@
+Sales Summary
+----------------------------
+Total Sales: ₦22,978.00
+
+Details:
+February.txt: ₦6,475.75
+January.txt: ₦7,501.50
+March.txt: ₦9,000.75
