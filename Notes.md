@@ -19,7 +19,7 @@
 
 (Below is the `GenerateSalesSummary()` method from my FileProject.)
 
-Console.WriteLine($"Total Sales: {totalSales:C}");
+{Console.WriteLine($"Total Sales: {totalSales:C}");
 
 GenerateSalesSummary(fileSales, totalSales);
 
@@ -43,4 +43,4 @@ static void GenerateSalesSummary(
     File.WriteAllText("SalesSummary.txt", report.ToString());
 
     Console.WriteLine("SalesSummary.txt created successfully.");
-}
+}}
