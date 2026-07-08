@@ -17,4 +17,30 @@
 
 ## Sales Summary Function
 
-(Paste the `GenerateSalesSummary()` method from your FileProject here.)
+(Below is the `GenerateSalesSummary()` method from my FileProject.)
+
+Console.WriteLine($"Total Sales: {totalSales:C}");
+
+GenerateSalesSummary(fileSales, totalSales);
+
+static void GenerateSalesSummary(
+    Dictionary<string, decimal> fileSales,
+    decimal totalSales)
+{
+    StringBuilder report = new StringBuilder();
+
+    report.AppendLine("Sales Summary");
+    report.AppendLine("----------------------------");
+    report.AppendLine($"Total Sales: {totalSales:C}");
+    report.AppendLine();
+    report.AppendLine("Details:");
+
+    foreach (var file in fileSales)
+    {
+        report.AppendLine($"{file.Key}: {file.Value:C}");
+    }
+
+    File.WriteAllText("SalesSummary.txt", report.ToString());
+
+    Console.WriteLine("SalesSummary.txt created successfully.");
+}
